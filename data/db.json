@@ -1,0 +1,267 @@
+{
+  "users": [
+    {
+      "id": "1796659134242",
+      "name": "prerna patil",
+      "email": "24amtics425@gmail.com",
+      "password": "$2a$10$sLt7gLk/O78xuOrbCdJHXuINfnfZ2U8YdsT66PfOZTuJGkLPRJrgO",
+      "role": "parent",
+      "grade": "Nursery"
+    },
+    {
+      "id": "1796660528309",
+      "name": "prerna patil",
+      "email": "24amtics42@gmail.com",
+      "password": "$2a$10$uv4J5s1bSIQ3WVu7cdVXx.i2H2NJigCDAYMOd32YbBZU3HsRj/tEu",
+      "role": "parent",
+      "grade": "Grade 1"
+    }
+  ],
+  "progress": [
+    {
+      "id": "1796659165787",
+      "userId": "1796659134242",
+      "lessonId": 3,
+      "score": 1,
+      "total": 1,
+      "completedAt": "2026-12-07T15:59:25.787Z"
+    },
+    {
+      "id": "1796659183109",
+      "userId": "1796659134242",
+      "lessonId": 4,
+      "score": 1,
+      "total": 2,
+      "completedAt": "2026-12-07T15:59:43.109Z"
+    },
+    {
+      "id": "1796659188407",
+      "userId": "1796659134242",
+      "lessonId": 4,
+      "score": 2,
+      "total": 2,
+      "completedAt": "2026-12-07T15:59:48.407Z"
+    },
+    {
+      "id": "1796659254176",
+      "userId": "1796659134242",
+      "lessonId": 8,
+      "score": 1,
+      "total": 1,
+      "completedAt": "2026-12-07T16:00:54.176Z"
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Alphabet Adventure: A to E",
+      "subject": "English",
+      "grade": "Nursery",
+      "topic": "Letters",
+      "emoji": "🔤",
+      "description": "Meet your first five letters with sounds and examples.",
+      "videoId": "hq3yfQnllfQ",
+      "duration": "6 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which letter comes first?",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "A is for…",
+          "options": [
+            "Ball",
+            "Apple",
+            "Cat"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Counting 1 to 10",
+      "subject": "Maths",
+      "grade": "Nursery",
+      "topic": "Numbers",
+      "emoji": "🔢",
+      "description": "Count objects and recognise numbers from 1 to 10.",
+      "videoId": "DR-cfDsHCGA",
+      "duration": "5 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "What comes after 4?",
+          "options": [
+            "3",
+            "5",
+            "7"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many fingers are on one hand?",
+          "options": [
+            "5",
+            "8",
+            "10"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Colours Around Us",
+      "subject": "EVS",
+      "grade": "Grade 1",
+      "topic": "Colours",
+      "emoji": "🎨",
+      "description": "Learn common colours through familiar objects.",
+      "videoId": "2v9s8v8v8v8",
+      "duration": "7 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which colour is a ripe banana usually?",
+          "options": [
+            "Blue",
+            "Yellow",
+            "Purple"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Addition Made Easy",
+      "subject": "Maths",
+      "grade": "Grade 2",
+      "topic": "Addition",
+      "emoji": "➕",
+      "description": "Understand addition using small numbers.",
+      "videoId": "mAvuom42NyY",
+      "duration": "8 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "2 + 3 = ?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "5 + 1 = ?",
+          "options": [
+            "6",
+            "7",
+            "4"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Parts of a Plant",
+      "subject": "EVS",
+      "grade": "Grade 3",
+      "topic": "Plants",
+      "emoji": "🌱",
+      "description": "Discover roots, stems, leaves, flowers and fruits.",
+      "videoId": "p3St意",
+      "duration": "9 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "Which part absorbs water?",
+          "options": [
+            "Flower",
+            "Root",
+            "Fruit"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Solar System",
+      "subject": "Science",
+      "grade": "Grade 4",
+      "topic": "Space",
+      "emoji": "🪐",
+      "description": "Explore the Sun and the planets in our solar system.",
+      "videoId": "libKVRa01L8",
+      "duration": "10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "Which star is at the centre of our solar system?",
+          "options": [
+            "Sun",
+            "Sirius",
+            "Polaris"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Fractions: Parts of a Whole",
+      "subject": "Maths",
+      "grade": "Grade 5",
+      "topic": "Fractions",
+      "emoji": "🍕",
+      "description": "Learn halves, thirds and quarters with simple examples.",
+      "videoId": "k5y4D2e2k9A",
+      "duration": "9 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "How many halves make one whole?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Good Habits and Cleanliness",
+      "subject": "EVS",
+      "grade": "Grade 1",
+      "topic": "Health",
+      "emoji": "🧼",
+      "description": "Learn simple habits that keep us healthy.",
+      "videoId": "a0gC4f3b5xM",
+      "duration": "6 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "When should we wash our hands?",
+          "options": [
+            "Before eating",
+            "Never",
+            "Only at night"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
